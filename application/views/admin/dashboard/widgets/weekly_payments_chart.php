@@ -1,0 +1,51 @@
+<?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
+<div class="widget" id="widget-<?php echo create_widget_id(); ?>" data-name="<?php echo _l('home_weekly_payment_records'); ?>">
+   <?php if(has_permission('payments','','view') || has_permission('invoices','','view_own')){ ?>
+   <div class="row" id="weekly_payments">
+      <div class="col-md-12">
+         <div class="panel_s mt-4">
+            <div class="panel-body card p-3 padding-10">
+               <div class="widget-dragger"></div>
+               <div class="col-md-12 ">
+                  <div class="d-flex justify-content-between">
+                     <div class="d-flex">
+                        <div class="d-flex bg-info-100 rounded-circle flex-center me-2" style="width:24px; height:24px">
+                           <span class="far fa-money-bill-alt fs--1" ></span>
+                        </div>
+                        <div>
+                           <p class="pull-left fw-bold"><?php echo _l('home_weekly_payment_records'); ?></p>
+                        </div>
+                     </div>
+                     <div>
+                        <?php if(has_permission('reports','','view')){ ?>
+                           <a href="<?php echo admin_url('reports/sales'); ?>" class="pull-right mtop5 fw-bold fs--1"><?php echo _l('home_stats_full_report'); ?></a>
+                           <div class="clearfix"></div>
+                           <?php } ?>
+                     </div>
+                  </div>
+                  <div class="clearfix"></div>
+                  <hr class="hr-panel-heading-dashboard">
+                  <div class="row mtop5">
+                  </div>
+                  <?php if (is_using_multiple_currencies()) { ?>
+                    <select class="selectpicker pull-left mbot15" name="currency" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                       <?php foreach($currencies as $currency){
+                          $selected = '';
+                          if($currency['isdefault'] == 1){
+                           $selected = 'selected';
+                        }
+                        ?>
+                        <option value="<?php echo $currency['id']; ?>" <?php echo $selected; ?> data-subtext="<?php echo $currency['name']; ?>"><?php echo $currency['symbol']; ?></option>
+                        <?php } ?>
+                     </select>
+                   <?php } ?>
+                   <canvas height="130" class="weekly-payments-chart-dashboard" id="weekly-payment-statistics"></canvas>
+                   <div class="clearfix"></div>
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+    <?php } ?>
+ </div>
+

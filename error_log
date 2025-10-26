@@ -1,0 +1,13 @@
+[15-Mar-2023 09:31:08 America/Bogota] PHP Fatal error:  Cannot redeclare mostrar() (previously declared in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php:21) in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php on line 21
+[15-Mar-2023 09:38:22 America/Bogota] PHP Fatal error:  Cannot redeclare mostrar() (previously declared in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php:21) in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php on line 21
+[15-Mar-2023 09:38:25 America/Bogota] PHP Fatal error:  Cannot redeclare mostrar() (previously declared in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php:21) in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php on line 21
+[15-Mar-2023 10:58:43 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php on line 15
+[15-Mar-2023 11:11:23 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php on line 14
+[15-Mar-2023 11:12:37 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/application/models/Mostrar_notificacion.php on line 14
+[15-Mar-2023 11:13:37 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/system/core/Common.php on line 461
+[15-Mar-2023 11:14:38 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/system/core/Common.php on line 621
+[15-Mar-2023 11:15:40 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/system/core/Common.php on line 469
+[15-Mar-2023 11:16:41 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/system/core/Common.php on line 621
+[15-Mar-2023 11:18:05 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/system/core/Log.php on line 172
+[15-Mar-2023 11:21:39 America/Bogota] PHP Fatal error:  Maximum execution time of 60 seconds exceeded in /home1/crmfacil/dev.crmfacilito.com/system/core/Common.php on line 621
+[20-Aug-2024 19:56:41 UTC] PHP Warning:  Version warning: Imagick was compiled against ImageMagick version 1692 but version 1693 is loaded. Imagick will run but may behave surprisingly in Unknown on line 0
